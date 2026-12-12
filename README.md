@@ -48,6 +48,7 @@ gh skill install nimiusrd/agent-skills commit-and-pr --scope project
 | [property-test-generator](skills/property-test-generator/SKILL.md) | fast-check、Hypothesis、proptest を使ったプロパティベーステストの設計・生成 | 「変更した関数にプロパティテストを追加して」 |
 | [incremental-refactoring](skills/incremental-refactoring/SKILL.md) | 候補を永続化し、小さな単位で段階的に整理 | 「改善候補を残して、一つずつ進めて」 |
 | [public-repository-setup](skills/public-repository-setup/SKILL.md) | 公開リポジトリの新規作成時に、ルールセット・リリース・Issue／PRの初期設定を行う | 「公開リポジトリを作って初期設定して」 |
+| [tauri-github-actions](skills/tauri-github-actions/SKILL.md) | Tauri v2 の通常 CI、配布対象のネイティブ検証、署名・公開の設計 | 「Tauri の PR を Linux CI に集約し、リリース前に Windows と macOS を検証して」 |
 
 各スキルの詳しい動作、制約、対応ツールは、それぞれの `SKILL.md` を参照してください。
 
